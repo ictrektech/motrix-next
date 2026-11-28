@@ -1,5 +1,7 @@
 # V-Burst VOS App
 
+During upgrades, keep app storage and select `amd-cpu` for `amd` or `arm-cpu` for `arm`. Supply the new `profiles` explicitly when using the VOS API. Select the matching old Profile on rollback. Application APIs stay the same.
+
 In VOS, open **Application Management → App Drawer → V-Burst → API Guide**.
 
 V-Burst provides a web UI for aria2 download task management.

@@ -1,5 +1,7 @@
 # V-Burst VOS 应用
 
+升级时保留应用存储，为旧 `amd` 和 `arm` 分别选择 `amd-cpu` 和 `arm-cpu`。通过 VOS API 升级时显式传入新 `profiles`。回退时选择旧版本对应选项。应用 API 保持一致。
+
 在 VOS 的「应用管理 → 应用抽屉 → V-Burst」分组中打开「API 接入指南」。
 
 V-Burst 提供基于 aria2 的下载任务管理 Web UI。

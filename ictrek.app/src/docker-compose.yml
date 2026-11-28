@@ -36,7 +36,7 @@ x-motrix-next-base: &motrix-next-base
 services:
   motrix-next-arm:
     <<: *motrix-next-base
-    profiles: ["arm"]
+    profiles: ["arm-cpu"]
     image: ${MOTRIX_ARM_IMAGE}
     pull_policy: always
     environment:
@@ -48,7 +48,7 @@ services:
 
   motrix-next-amd:
     <<: *motrix-next-base
-    profiles: ["amd"]
+    profiles: ["amd-cpu"]
     image: ${MOTRIX_AMD_IMAGE}
     pull_policy: always
     environment:
