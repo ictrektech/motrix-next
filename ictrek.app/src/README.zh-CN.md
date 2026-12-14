@@ -27,3 +27,7 @@ ${MOTRIX_SHARED_PATH:-/data/vos_workspace/motrix}
 下载文件和 aria2 会话状态放在该根目录的 `downloads/` 子目录，容器内映射路径为 `/downloads`，aria2 session 文件为 `/downloads/.aria2/aria2.session`。`MOTRIX_SHARED_PATH` 使用 `com.ictrek.download.storage` 共享提示，其他应用声明相同 hint 后可选择同一个公共目录。
 
 在使用 Traefik v3 的 VOS 上，从浏览器直接打开应用根地址会跳转到 VOS 应用页面。嵌入页面和 API 请求沿用原有路由。
+
+## 离线启动与存储
+
+离线启动需要本机已缓存所选平台的镜像，且原存储已挂载并可写。应用会自动重建临时运行目录。请保留数据中的隐藏文件 .vos-volume-id。若日志出现 VOS storage not ready，请恢复原存储和标记后重新启用应用。离线时依赖外网的功能仍需联网。API、端口和认证方式保持不变。 请确保选定的共享目录下已有 downloads 子目录。

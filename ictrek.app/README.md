@@ -90,3 +90,9 @@ https://<vos-host>:1180/app/com.ictrek.motrix-next/
 - VOS 内部侧边栏路径：`#/app/com.ictrek.motrix-next/downloads`
 
 `scripts/package.sh` 会在生成 `app.tar.gz` 后校验以上字段；不匹配时直接失败。新增或修改入口时必须同步更新模板和脚本校验值。
+
+## VOS offline startup / 离线启动
+
+离线启动需要本机已缓存所选平台的镜像，且原存储已挂载并可写。应用会自动重建临时运行目录。请保留数据中的隐藏文件 .vos-volume-id。若日志出现 VOS storage not ready，请恢复原存储和标记后重新启用应用。离线时依赖外网的功能仍需联网。API、端口和认证方式保持不变。 请确保选定的共享目录下已有 downloads 子目录。
+
+Offline startup requires cached images for the selected platform and the original writable storage. The app recreates its temporary runtime directory. Keep the hidden .vos-volume-id file with the data. If the log shows VOS storage not ready, restore the original mount and marker before enabling the app again. Online features still require connectivity. APIs, ports and authentication are unchanged. Ensure the selected shared directory contains the downloads subdirectory.
